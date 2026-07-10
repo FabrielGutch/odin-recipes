@@ -1,1 +1,1 @@
-# odin-recipes
+I am making a recipe page for the odin project? I am not entirely sure what i am supposed to put here haha.
